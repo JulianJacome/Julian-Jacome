@@ -46,8 +46,8 @@
 
 ## 📫 Contacto
 Si quieres colaborar o ver demos:
-- GitHub: https://github.com/<!-- TU_USER -->
-- Email: <!-- tu correo acá -->
+- GitHub: https://github.com/JulianJacome
+- Email: julian.jacome@upec.edu.ec
 - LinkedIn/Portafolio: <!-- link si tienes -->
 
 ---
