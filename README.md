@@ -1,7 +1,7 @@
 <!-- ====== HERO ====== -->
-<div align="center">
+<div align="center">    
 <!-- Header animado con olas -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,12,20&text=Hola,%20soy%20Jaime%20👋&fontSize=50&fontColor=fff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,12,20&text=Hola,%20soy%20Julian%20👋&fontSize=50&fontColor=fff&animation=fadeIn" />
 
 <p>
   <a href="https://github.com/<!-- TU_USER -->">
